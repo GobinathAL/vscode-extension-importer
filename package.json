@@ -3,8 +3,8 @@
   "displayName": "VSCode Extension Importer",
   "description": "Import specific VS Code extensions into Cursor. Pick extensions from your local VS Code install or download directly from the VS Code Marketplace.",
   "version": "0.1.0",
-  "publisher": "gobinathal",
-  "author": "gobinathal",
+  "publisher": "GobinathAL",
+  "author": "GobinathAL",
   "license": "MIT",
   "engines": {
     "vscode": "^1.70.0"
