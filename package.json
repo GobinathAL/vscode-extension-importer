@@ -1,0 +1,61 @@
+{
+  "name": "vscode-extension-importer",
+  "displayName": "VSCode Extension Importer",
+  "description": "Import specific VS Code extensions into Cursor. Pick extensions from your local VS Code install or download directly from the VS Code Marketplace.",
+  "version": "0.1.0",
+  "publisher": "gobinathal",
+  "author": "gobinathal",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "cursor",
+    "vscode",
+    "extensions",
+    "import",
+    "vsix",
+    "marketplace"
+  ],
+  "main": "./extension.js",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#0e639c",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gobinathal/vscode-extension-importer"
+  },
+  "bugs": {
+    "url": "https://github.com/gobinathal/vscode-extension-importer/issues"
+  },
+  "homepage": "https://github.com/gobinathal/vscode-extension-importer#readme",
+  "scripts": {
+    "prepack": "npm run build || true",
+    "package": "npx vsce package",
+    "publish:openvsx": "npx ovsx publish *.vsix -p $OPENVSX_TOKEN",
+    "publish:openvsx:dry": "npx ovsx publish *.vsix -p $OPENVSX_TOKEN --dry-run"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "vscodeextensionimporter.import",
+        "title": "VSCode Extension Importer: Import VSCode Extension"
+      }
+    ]
+  },
+  "activationEvents": [
+    "onCommand:vscodeextensionimporter.import"
+  ],
+  "dependencies": {
+    "adm-zip": "^0.5.12"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.0.0",
+    "ovsx": "^0.8.0"
+  }
+}

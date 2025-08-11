@@ -1,0 +1,27 @@
+scripts/
+# Dependencies
+npm-debug.log
+package-lock.json
+
+# Build artifacts
+dist/
+*.vsix
+
+# Development files
+.vscode/
+.git/
+.gitignore
+.github/
+INSTALL.md
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
